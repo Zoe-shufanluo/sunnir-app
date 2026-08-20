@@ -13,12 +13,12 @@ export interface UseGeolocationReturn {
 }
 
 const ERRORS: Record<number, string> = {
-  1: "需要定位权限才能寻找阳光",
-  2: "无法获取位置信息",
-  3: "定位超时，请重试",
+  1: "We need your location permission to find sunny places.",
+  2: "We couldn't get your location. Please try again.",
+  3: "Location request timed out. Please try again.",
 };
 
-const UNSUPPORTED_MESSAGE = "当前浏览器不支持定位功能";
+const UNSUPPORTED_MESSAGE = "This browser does not support location services.";
 
 function fetchPosition(): Promise<GeolocationPosition> {
   return new Promise((resolve, reject) => {

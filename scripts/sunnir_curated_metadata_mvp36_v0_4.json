@@ -1,0 +1,1735 @@
+[
+  {
+    "place_id": "maungawhau-mount-eden-summit",
+    "canonical_name": "Maungawhau / Mount Eden Summit",
+    "suburb_or_area": "Mount Eden",
+    "primary_category": "viewpoint",
+    "categories": [
+      "viewpoint"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "A",
+    "curation_score": 5,
+    "source_count": 2,
+    "source_forms": [
+      "google_form_zh"
+    ],
+    "source_languages": [
+      "zh"
+    ],
+    "short_description": "A scenic summit recommended for sunset views, photos, quiet time and short walks.",
+    "best_for": [
+      "walking",
+      "sunset",
+      "taking_photos",
+      "quiet_time",
+      "dog_walk"
+    ],
+    "vibe": [
+      "relaxed",
+      "scenic"
+    ],
+    "best_time": [
+      "sunset",
+      "evening"
+    ],
+    "tips": [
+      "风大",
+      "风大"
+    ],
+    "recommendation_reasons": [
+      "喜欢在上面静静观赏日落",
+      "喜欢在上面静静观赏日落"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/RSabmmArCkXwLHMk9",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "michael-joseph-savage-memorial-park-bastion-point",
+    "canonical_name": "Michael Joseph Savage Memorial Park / Bastion Point",
+    "suburb_or_area": "Orakei / Mission Bay",
+    "primary_category": "viewpoint",
+    "categories": [
+      "park",
+      "viewpoint"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "A",
+    "curation_score": 5,
+    "source_count": 2,
+    "source_forms": [
+      "google_form_zh"
+    ],
+    "source_languages": [
+      "zh"
+    ],
+    "short_description": "A scenic park and viewpoint near Mission Bay, recommended for green lawns, picnics, sea views and sunset photos.",
+    "best_for": [
+      "getting_sun",
+      "sea_view",
+      "picnic",
+      "sunset",
+      "taking_photos",
+      "date",
+      "dog_walk",
+      "walking",
+      "reading",
+      "coffee",
+      "quiet_time",
+      "meeting_friends",
+      "family_outing"
+    ],
+    "vibe": [
+      "relaxed",
+      "scenic",
+      "cozy",
+      "touristy_but_worth_it",
+      "quiet",
+      "lively",
+      "artsy",
+      "nature_focused"
+    ],
+    "best_time": [
+      "afternoon",
+      "sunset",
+      "any_sunny_day"
+    ],
+    "tips": [
+      "风大，微凉"
+    ],
+    "recommendation_reasons": [
+      "漂亮的绿色草地和一块设计别致的花园，草地上野餐是很棒的选择，还可以眺望天空塔和德文港",
+      "如果云知道拍摄地，落日非常美"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/d9eGUobt5i3k1bfq7?g_st=ic; 19 Hapimana Street, Orakei, Auckland 1071",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "mission-bay-beach",
+    "canonical_name": "Mission Bay Beach",
+    "suburb_or_area": "Mission Bay",
+    "primary_category": "beach",
+    "categories": [
+      "beach",
+      "walk",
+      "cafe"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "A",
+    "curation_score": 5,
+    "source_count": 2,
+    "source_forms": [
+      "google_form_en",
+      "google_form_zh"
+    ],
+    "source_languages": [
+      "en",
+      "zh"
+    ],
+    "short_description": "A classic waterfront spot recommended for sea views, walking, picnics, sunsets and relaxing by the beach.",
+    "best_for": [
+      "getting_sun",
+      "walking",
+      "sea_view",
+      "picnic",
+      "sunset",
+      "taking_photos",
+      "quiet_time",
+      "coffee"
+    ],
+    "vibe": [
+      "quiet",
+      "relaxed",
+      "scenic",
+      "cozy",
+      "nature_focused"
+    ],
+    "best_time": [
+      "afternoon",
+      "sunset",
+      "evening",
+      "weekends",
+      "morning"
+    ],
+    "tips": [
+      "I always take my camera with me"
+    ],
+    "recommendation_reasons": [
+      "风景好，很舒服，适合放松",
+      "It’s lovely and natural beauty"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/Yh6e9WzPP6ruSEQE7",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "orewa-beach",
+    "canonical_name": "Orewa Beach",
+    "suburb_or_area": "Orewa",
+    "primary_category": "beach",
+    "categories": [
+      "beach",
+      "viewpoint"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "A",
+    "curation_score": 5,
+    "source_count": 2,
+    "source_forms": [
+      "google_form_en"
+    ],
+    "source_languages": [
+      "en"
+    ],
+    "short_description": "A beach destination recommended for sea views, cafes, sunlight, walking and sunset photos.",
+    "best_for": [
+      "getting_sun",
+      "walking",
+      "sea_view",
+      "picnic",
+      "reading",
+      "sunset",
+      "taking_photos",
+      "meeting_friends",
+      "date",
+      "dog_walk",
+      "family_outing",
+      "coffee"
+    ],
+    "vibe": [
+      "relaxed",
+      "scenic",
+      "family_friendly",
+      "nature_focused",
+      "lively",
+      "local",
+      "touristy_but_worth_it"
+    ],
+    "best_time": [
+      "midday",
+      "afternoon",
+      "sunset",
+      "evening",
+      "weekends",
+      "any_sunny_day",
+      "morning",
+      "weekdays"
+    ],
+    "tips": [
+      "Nearby cafes and restaurants are great"
+    ],
+    "recommendation_reasons": [
+      "It's Orewa Beach! One of the nicest beaches in Auckland",
+      "view,cafes,sunlight,shopping"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/2Lc2pNgzVf2QQAfT7",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "tahuna-torea-nature-reserve",
+    "canonical_name": "Tahuna Torea Nature Reserve",
+    "suburb_or_area": "Glendowie / Wai-o-taiki Bay",
+    "primary_category": "park",
+    "categories": [
+      "walk",
+      "viewpoint",
+      "park"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "A",
+    "curation_score": 5,
+    "source_count": 2,
+    "source_forms": [
+      "google_form_en"
+    ],
+    "source_languages": [
+      "en"
+    ],
+    "short_description": "A nature reserve walk recommended for sunny spots, birdlife and views across the Tamaki River.",
+    "best_for": [
+      "walking",
+      "sea_view",
+      "taking_photos",
+      "quiet_time"
+    ],
+    "vibe": [
+      "relaxed",
+      "scenic",
+      "nature_focused",
+      "quiet"
+    ],
+    "best_time": [
+      "morning",
+      "afternoon",
+      "not_sure"
+    ],
+    "tips": [
+      "Best entrance is from West Tamaki Road, small carpark there",
+      "Carpark not big but you can park further up the street"
+    ],
+    "recommendation_reasons": [
+      "Some sunny spots, but a beautiful walk with birdlife",
+      "The view across the Tamaki river"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/BcyzUYAtYoh8W7tf6; https://maps.app.goo.gl/sxNdxU5QqbFJMtV66",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "akarana-eatery",
+    "canonical_name": "Akarana Eatery",
+    "suburb_or_area": "Orakei / Mission Bay",
+    "primary_category": "cafe",
+    "categories": [
+      "beach",
+      "viewpoint",
+      "cafe",
+      "restaurant_bar",
+      "library",
+      "hidden_gem"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "A",
+    "curation_score": 5,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_zh"
+    ],
+    "source_languages": [
+      "zh"
+    ],
+    "short_description": "A waterfront eatery near Mission Bay and Orakei, recommended for sea views, sunny seating, food and quiet work time.",
+    "best_for": [
+      "getting_sun",
+      "walking",
+      "sea_view",
+      "reading",
+      "brunch",
+      "sunset",
+      "taking_photos",
+      "studying_working",
+      "quiet_time",
+      "meeting_friends",
+      "date",
+      "family_outing"
+    ],
+    "vibe": [
+      "quiet",
+      "relaxed",
+      "scenic",
+      "local",
+      "cozy",
+      "family_friendly"
+    ],
+    "best_time": [
+      "midday",
+      "afternoon",
+      "sunset",
+      "any_sunny_day"
+    ],
+    "tips": [
+      "有很多停车场，距离mission bay也很近"
+    ],
+    "recommendation_reasons": [
+      "这个餐厅是通过偶然事件发现的，很少有人推荐，首先餐厅位置距离mission bay很近，具体位置在orakei这个悠闲富裕的区，海景开阔，室内装潢清爽，整体是蓝白色调，餐厅外有一大片草地，独木艇停在空地上。其次这里有免费WiFi可以用，室内外都可以看海和晒太阳，可以在这里安静学习 工作，或者只是看着海景喝着茶发发呆。除此之外餐饮方面也很棒，三文鱼和炸物都很美味～最后，周围有大量停车场，还有健身房和儿童活动空间，适合各种年龄段的人过来放松～"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/pwozavZdLvjH5pD46",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "duder-regional-park",
+    "canonical_name": "Duder Regional Park",
+    "suburb_or_area": "Clevedon",
+    "primary_category": "park",
+    "categories": [
+      "beach",
+      "park",
+      "walk"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "A",
+    "curation_score": 5,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_zh"
+    ],
+    "source_languages": [
+      "zh"
+    ],
+    "short_description": "A coastal regional park recommended for beginner-friendly walks, healing scenery and sea views.",
+    "best_for": [
+      "getting_sun",
+      "walking",
+      "sea_view",
+      "picnic",
+      "reading",
+      "coffee",
+      "brunch",
+      "sunset",
+      "taking_photos",
+      "quiet_time",
+      "meeting_friends",
+      "date",
+      "dog_walk",
+      "family_outing"
+    ],
+    "vibe": [
+      "quiet",
+      "relaxed",
+      "scenic",
+      "lively",
+      "local",
+      "cozy",
+      "family_friendly",
+      "nature_focused"
+    ],
+    "best_time": [
+      "morning",
+      "midday",
+      "afternoon",
+      "sunset"
+    ],
+    "tips": [
+      "💩太多...穿个防脏的鞋子"
+    ],
+    "recommendation_reasons": [
+      "风景很治愈！徒步小白友好"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/KGzyf5cRGhPx2qwJ8",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "parnell-rose-garden",
+    "canonical_name": "Parnell Rose Garden",
+    "suburb_or_area": "Parnell",
+    "primary_category": "park",
+    "categories": [
+      "beach",
+      "park",
+      "viewpoint"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "A",
+    "curation_score": 5,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_en"
+    ],
+    "source_languages": [
+      "en"
+    ],
+    "short_description": "A central park and garden area recommended for sunny walks, picnics and easy access to nearby Judges Bay.",
+    "best_for": [
+      "getting_sun",
+      "walking",
+      "sea_view",
+      "picnic",
+      "reading",
+      "sunset",
+      "taking_photos",
+      "quiet_time",
+      "meeting_friends",
+      "date",
+      "dog_walk",
+      "family_outing"
+    ],
+    "vibe": [
+      "quiet",
+      "relaxed",
+      "scenic",
+      "local",
+      "family_friendly",
+      "nature_focused"
+    ],
+    "best_time": [
+      "any_sunny_day"
+    ],
+    "tips": [
+      "Cafe 100m up the road; Judges Bay is 100 m down the path at the bottom of the park"
+    ],
+    "recommendation_reasons": [
+      "Lovely place near the centre of town"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/zY8XTsgyjeBqZx9c9",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "ambury-regional-park-ambury-farm",
+    "canonical_name": "Ambury Regional Park / Ambury Farm",
+    "suburb_or_area": "Mangere Bridge",
+    "primary_category": "park",
+    "categories": [
+      "beach",
+      "park",
+      "walk",
+      "viewpoint"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "A",
+    "curation_score": 4,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_en"
+    ],
+    "source_languages": [
+      "en"
+    ],
+    "short_description": "A harbour-side farm park recommended for quiet walks, wildlife, family outings and Manukau Harbour views.",
+    "best_for": [
+      "getting_sun",
+      "walking",
+      "sea_view",
+      "picnic",
+      "taking_photos",
+      "quiet_time",
+      "meeting_friends",
+      "dog_walk",
+      "family_outing"
+    ],
+    "vibe": [
+      "quiet",
+      "relaxed",
+      "scenic",
+      "family_friendly",
+      "nature_focused",
+      "hidden_gem"
+    ],
+    "best_time": [
+      "morning",
+      "midday",
+      "afternoon",
+      "weekdays",
+      "weekends"
+    ],
+    "tips": [
+      "Walk around the coastal track. Never busy. Good flat biking path from Mangere Bridge too."
+    ],
+    "recommendation_reasons": [
+      "Lovely views of the Manukau Harbour. Never busy. Farm. Wildlife."
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/Z3UjzbixiZdw7aT59",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "cct-lavender-farm-cafe",
+    "canonical_name": "CCT Lavender Farm & Cafe",
+    "suburb_or_area": "Karaka",
+    "primary_category": "park",
+    "categories": [
+      "park",
+      "walk",
+      "cafe",
+      "restaurant_bar"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "A",
+    "curation_score": 4,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_en"
+    ],
+    "source_languages": [
+      "en"
+    ],
+    "short_description": "A seasonal farm and cafe destination recommended for lavender fields, family outings and sunny walks.",
+    "best_for": [
+      "getting_sun",
+      "walking",
+      "coffee",
+      "brunch",
+      "family_outing"
+    ],
+    "vibe": [
+      "scenic",
+      "lively",
+      "family_friendly",
+      "nature_focused"
+    ],
+    "best_time": [
+      "morning",
+      "midday",
+      "afternoon",
+      "weekdays",
+      "weekends"
+    ],
+    "tips": [
+      "Lots of parking, can get busy in summer but there is overflow parking. Lavender season and trail is only open Dec, Jan, Feb but cafe always open."
+    ],
+    "recommendation_reasons": [
+      "Lovely food with quick service for such a large place (has an almost barn like feel inside with high ceilings). Both counter and cooked meals. Option for walking around the lavender fields and flower picking for a small fee (free for children 10 and under). Restaurant is disability friendly while the trail is not. (Although they did offer a quad ride if arranged before). No pets except guide dogs. Small playground and outside toys."
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/9bKUN7Emz2ALzGBt9",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "cheltenham-beach",
+    "canonical_name": "Cheltenham Beach",
+    "suburb_or_area": "Devonport",
+    "primary_category": "beach",
+    "categories": [
+      "beach",
+      "viewpoint"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "A",
+    "curation_score": 4,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_en"
+    ],
+    "source_languages": [
+      "en"
+    ],
+    "short_description": "A quiet Devonport beach recommended for safe swimming, Rangitoto views, reading and relaxed sunny time.",
+    "best_for": [
+      "getting_sun",
+      "sea_view",
+      "picnic",
+      "reading",
+      "sunset",
+      "taking_photos",
+      "quiet_time",
+      "meeting_friends",
+      "date",
+      "dog_walk",
+      "family_outing"
+    ],
+    "vibe": [
+      "quiet",
+      "relaxed",
+      "scenic",
+      "local",
+      "family_friendly",
+      "hidden_gem"
+    ],
+    "best_time": [
+      "morning",
+      "sunset",
+      "evening",
+      "weekdays",
+      "any_sunny_day"
+    ],
+    "tips": [
+      "Limited parking as only direct access is side streets"
+    ],
+    "recommendation_reasons": [
+      "Very safe, quiet beach, beautiful view of Rangitoto"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/2b14NGn2KvkzKoW38",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "devonport-library",
+    "canonical_name": "Devonport Library",
+    "suburb_or_area": "Devonport",
+    "primary_category": "library",
+    "categories": [
+      "library"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "A",
+    "curation_score": 4,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_en"
+    ],
+    "source_languages": [
+      "en"
+    ],
+    "short_description": "A library and study-friendly place in Devonport recommended for walking, sea view, studying / working.",
+    "best_for": [
+      "walking",
+      "sea_view",
+      "studying_working",
+      "quiet_time"
+    ],
+    "vibe": [
+      "quiet",
+      "scenic"
+    ],
+    "best_time": [
+      "morning",
+      "midday",
+      "afternoon"
+    ],
+    "tips": [],
+    "recommendation_reasons": [
+      "Nice view and people watching. close to devonport shops."
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/osMrNN7kGgLERZ159",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "hill-house-cafe",
+    "canonical_name": "Hill House Cafe",
+    "suburb_or_area": "Hillsborough",
+    "primary_category": "cafe",
+    "categories": [
+      "cafe"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "A",
+    "curation_score": 4,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_en"
+    ],
+    "source_languages": [
+      "en"
+    ],
+    "short_description": "A cafe in a heritage building beside a park, recommended for coffee, brunch and a relaxed sunny-day stop.",
+    "best_for": [
+      "getting_sun",
+      "walking",
+      "picnic",
+      "coffee",
+      "brunch",
+      "sunset",
+      "taking_photos",
+      "studying_working",
+      "quiet_time",
+      "meeting_friends",
+      "date",
+      "dog_walk",
+      "family_outing"
+    ],
+    "vibe": [
+      "relaxed",
+      "lively",
+      "cozy",
+      "artsy",
+      "family_friendly",
+      "nature_focused",
+      "hidden_gem"
+    ],
+    "best_time": [
+      "any_sunny_day"
+    ],
+    "tips": [
+      "Sometimes the place gets booked for an event and only take in limited walk-in customers."
+    ],
+    "recommendation_reasons": [
+      "This is a cafe in a beautiful heritage building beside a nice park."
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/NNeWdL7GjnEpKkS57",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "long-bay-beach",
+    "canonical_name": "Long Bay Beach",
+    "suburb_or_area": "North Shore",
+    "primary_category": "beach",
+    "categories": [
+      "beach"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "A",
+    "curation_score": 4,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_zh"
+    ],
+    "source_languages": [
+      "zh"
+    ],
+    "short_description": "A beach spot recommended for sun, sea views, picnics and BBQ facilities.",
+    "best_for": [
+      "getting_sun",
+      "walking",
+      "sea_view",
+      "picnic",
+      "reading",
+      "coffee",
+      "studying_working"
+    ],
+    "vibe": [
+      "quiet",
+      "relaxed",
+      "scenic"
+    ],
+    "best_time": [
+      "afternoon",
+      "sunset"
+    ],
+    "tips": [],
+    "recommendation_reasons": [
+      "Near beach and enough bbq stove"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/AoF1G6VGwAyGdtoR6",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "maungauika-north-head",
+    "canonical_name": "Maungauika / North Head",
+    "suburb_or_area": "Devonport",
+    "primary_category": "viewpoint",
+    "categories": [
+      "beach",
+      "viewpoint"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "A",
+    "curation_score": 4,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_en"
+    ],
+    "source_languages": [
+      "en"
+    ],
+    "short_description": "A Devonport viewpoint recommended for Auckland and gulf views, walking, picnics and sunset.",
+    "best_for": [
+      "getting_sun",
+      "walking",
+      "sea_view",
+      "picnic",
+      "reading",
+      "sunset",
+      "taking_photos",
+      "quiet_time",
+      "meeting_friends",
+      "date",
+      "dog_walk",
+      "family_outing"
+    ],
+    "vibe": [
+      "quiet",
+      "relaxed",
+      "scenic",
+      "local"
+    ],
+    "best_time": [
+      "morning",
+      "midday",
+      "afternoon",
+      "sunset",
+      "weekdays",
+      "weekends",
+      "any_sunny_day"
+    ],
+    "tips": [
+      "Parking is a bit limited but there is a bus stop close by"
+    ],
+    "recommendation_reasons": [
+      "Fantastic views of Auckland and gulf"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/bDcWm8AMqGZy8Diq6",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "panmure-basin",
+    "canonical_name": "Panmure Basin",
+    "suburb_or_area": "Panmure",
+    "primary_category": "beach",
+    "categories": [
+      "beach",
+      "walk",
+      "viewpoint",
+      "hidden_gem"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "A",
+    "curation_score": 4,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_en"
+    ],
+    "source_languages": [
+      "en"
+    ],
+    "short_description": "A beginner-friendly loop walk around the basin, recommended for sunsets, quiet time and dog walks.",
+    "best_for": [
+      "getting_sun",
+      "walking",
+      "sunset",
+      "quiet_time",
+      "dog_walk"
+    ],
+    "vibe": [
+      "quiet",
+      "relaxed",
+      "scenic",
+      "family_friendly",
+      "hidden_gem"
+    ],
+    "best_time": [
+      "morning",
+      "sunset",
+      "any_sunny_day"
+    ],
+    "tips": [],
+    "recommendation_reasons": [
+      "It’s a 45-minute loop-round walk around the basin/lagoon in the middle of town, super beginner friendly and awesome sunset! Very close to Mt Wellington if you up for a scenic hike immediately afterwards😎"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/EsVUNF18RAoPRUHt5",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "point-chevalier-beach",
+    "canonical_name": "Point Chevalier Beach",
+    "suburb_or_area": "Point Chevalier",
+    "primary_category": "beach",
+    "categories": [
+      "beach"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "A",
+    "curation_score": 4,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_en"
+    ],
+    "source_languages": [
+      "en"
+    ],
+    "short_description": "An accessible central-west beach recommended for quiet sunny days, parking, sea views and casual walks.",
+    "best_for": [
+      "getting_sun",
+      "walking",
+      "sea_view",
+      "picnic",
+      "reading",
+      "coffee",
+      "brunch",
+      "sunset",
+      "taking_photos",
+      "quiet_time",
+      "dog_walk",
+      "family_outing"
+    ],
+    "vibe": [
+      "quiet",
+      "relaxed",
+      "scenic",
+      "local",
+      "family_friendly",
+      "nature_focused"
+    ],
+    "best_time": [
+      "morning",
+      "midday",
+      "afternoon",
+      "sunset",
+      "weekdays",
+      "weekends",
+      "any_sunny_day"
+    ],
+    "tips": [
+      "Can be busy in the weekends and holidays. But any other Sunny day and the beah is normally pretty quiet"
+    ],
+    "recommendation_reasons": [
+      "Very accessible, not far from central auckland. Parking easy. Very close to where I live. There is a cafe not far as well."
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/XmyAep6TYCpPn62n9",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "puhoi-cottage-tea-rooms",
+    "canonical_name": "Puhoi Cottage Tea Rooms",
+    "suburb_or_area": "Puhoi",
+    "primary_category": "restaurant_bar",
+    "categories": [
+      "restaurant_bar"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "A",
+    "curation_score": 4,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_zh"
+    ],
+    "source_languages": [
+      "zh"
+    ],
+    "short_description": "A restaurant and bar in Puhoi recommended for getting some sun, walking, meeting friends.",
+    "best_for": [
+      "getting_sun",
+      "walking",
+      "meeting_friends",
+      "date"
+    ],
+    "vibe": [
+      "quiet",
+      "scenic",
+      "nature_focused"
+    ],
+    "best_time": [
+      "any_sunny_day"
+    ],
+    "tips": [
+      "有不小比例会遇到开哈雷摩托的机车党，也是一个不一样的风景"
+    ],
+    "recommendation_reasons": [
+      "能够喝到比较传统的英式下午茶，周围景色很美，可以延Puhoi river散步，尤其推荐秋天前往"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/6JhLdyQbtyZjWR5F8",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "shakespear-regional-park",
+    "canonical_name": "Shakespear Regional Park",
+    "suburb_or_area": "Army Bay / Whangaparaoa",
+    "primary_category": "beach",
+    "categories": [
+      "beach",
+      "park"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "A",
+    "curation_score": 4,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_en"
+    ],
+    "source_languages": [
+      "en"
+    ],
+    "short_description": "A coastal regional park with beaches, farm scenery and picnic-friendly sunny spaces.",
+    "best_for": [
+      "getting_sun",
+      "walking",
+      "sea_view",
+      "picnic"
+    ],
+    "vibe": [
+      "quiet",
+      "relaxed",
+      "scenic",
+      "family_friendly"
+    ],
+    "best_time": [
+      "morning",
+      "afternoon",
+      "weekdays",
+      "weekends",
+      "any_sunny_day"
+    ],
+    "tips": [
+      "Bring a bucket, if the tide is off, pick your own pipi on the beach. Please pay attention to the limit each person."
+    ],
+    "recommendation_reasons": [
+      "Bayside sanctuary with a boat ramp, 3 beaches and a campground, plus paddocks with farm animals"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/EJZ4YJQSQAaWAy6H7?g_st=ac",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "st-heliers-bay-bistro",
+    "canonical_name": "St Heliers Bay Bistro",
+    "suburb_or_area": "St Heliers",
+    "primary_category": "restaurant_bar",
+    "categories": [
+      "beach",
+      "restaurant_bar"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "A",
+    "curation_score": 4,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_en"
+    ],
+    "source_languages": [
+      "en"
+    ],
+    "short_description": "A restaurant and bar in St Heliers recommended for getting some sun, sea view, brunch.",
+    "best_for": [
+      "getting_sun",
+      "sea_view",
+      "brunch",
+      "meeting_friends"
+    ],
+    "vibe": [
+      "relaxed",
+      "scenic"
+    ],
+    "best_time": [
+      "morning",
+      "midday"
+    ],
+    "tips": [],
+    "recommendation_reasons": [
+      "Nice sea view and great food"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/n7tUKpu1M9ZN1P826?g_st=ic",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "takapuna-beach",
+    "canonical_name": "Takapuna Beach",
+    "suburb_or_area": "Takapuna",
+    "primary_category": "beach",
+    "categories": [
+      "beach"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "A",
+    "curation_score": 4,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_zh"
+    ],
+    "source_languages": [
+      "zh"
+    ],
+    "short_description": "A beach and waterfront in Takapuna recommended for getting some sun, walking, sea view.",
+    "best_for": [
+      "getting_sun",
+      "walking",
+      "sea_view",
+      "quiet_time"
+    ],
+    "vibe": [
+      "relaxed",
+      "scenic",
+      "local"
+    ],
+    "best_time": [
+      "afternoon"
+    ],
+    "tips": [],
+    "recommendation_reasons": [
+      "风景好，设备齐全便利"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/XAVTLYFS5VzV6MLB6",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "takarunga-mount-victoria",
+    "canonical_name": "Takarunga / Mount Victoria",
+    "suburb_or_area": "Devonport",
+    "primary_category": "viewpoint",
+    "categories": [
+      "viewpoint",
+      "walk"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "A",
+    "curation_score": 4,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_zh"
+    ],
+    "source_languages": [
+      "zh"
+    ],
+    "short_description": "A Devonport viewpoint recommended for sea views, sunset walks and a calm sunny-day escape.",
+    "best_for": [
+      "getting_sun",
+      "walking",
+      "sea_view",
+      "picnic",
+      "reading",
+      "brunch",
+      "sunset",
+      "taking_photos",
+      "studying_working",
+      "quiet_time",
+      "meeting_friends",
+      "date",
+      "dog_walk",
+      "family_outing"
+    ],
+    "vibe": [
+      "quiet",
+      "relaxed",
+      "scenic",
+      "local",
+      "cozy",
+      "family_friendly",
+      "nature_focused",
+      "touristy_but_worth_it"
+    ],
+    "best_time": [
+      "morning",
+      "midday",
+      "afternoon",
+      "sunset",
+      "evening",
+      "weekdays",
+      "weekends",
+      "any_sunny_day"
+    ],
+    "tips": [
+      "风大，带件外套"
+    ],
+    "recommendation_reasons": [
+      "天气好的时候非常像日漫二次元里的世界 非常适合看日落 无敌了"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/vSMNtVsQgF6WGUuY8",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "te-uru-waitakere-contemporary-gallery",
+    "canonical_name": "Te Uru Waitakere Contemporary Gallery",
+    "suburb_or_area": "Titirangi",
+    "primary_category": "gallery",
+    "categories": [
+      "gallery"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "A",
+    "curation_score": 4,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_en"
+    ],
+    "source_languages": [
+      "en"
+    ],
+    "short_description": "A free public gallery in Titirangi recommended as an artsy stop on the way to the west coast.",
+    "best_for": [
+      "sea_view",
+      "reading",
+      "taking_photos",
+      "quiet_time"
+    ],
+    "vibe": [
+      "quiet",
+      "relaxed",
+      "artsy"
+    ],
+    "best_time": [
+      "weekdays",
+      "weekends"
+    ],
+    "tips": [
+      "Check the website before visiting and you will have an idea what exhibition is on currently."
+    ],
+    "recommendation_reasons": [
+      "It's a 7-day modern art gallery open to the public and it's free entry! On the way to the west beach, take a break and soak yourself in the charm of arts."
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/BB2xMw5bDoNTrLoNA?g_st=ac",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "parable-house",
+    "canonical_name": "Parable House",
+    "suburb_or_area": "Eden Terrace",
+    "primary_category": "cafe",
+    "categories": [
+      "cafe"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "B",
+    "curation_score": 3,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_en"
+    ],
+    "source_languages": [
+      "en"
+    ],
+    "short_description": "A cafe and bakery in Eden Terrace recommended for getting some sun, reading, coffee.",
+    "best_for": [
+      "getting_sun",
+      "reading",
+      "coffee",
+      "brunch",
+      "meeting_friends",
+      "date"
+    ],
+    "vibe": [
+      "quiet",
+      "relaxed",
+      "family_friendly"
+    ],
+    "best_time": [
+      "morning",
+      "midday",
+      "afternoon",
+      "weekdays",
+      "weekends",
+      "any_sunny_day"
+    ],
+    "tips": [],
+    "recommendation_reasons": [
+      "The coffee and the outdoor area out back is great, plenty of sun!"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/H2o1jLGD63R1RQ3D6",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "hardcore-caf",
+    "canonical_name": "HARDcore Café",
+    "suburb_or_area": "Auckland CBD",
+    "primary_category": "cafe",
+    "categories": [
+      "cafe"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "C",
+    "curation_score": 2,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_en"
+    ],
+    "source_languages": [
+      "en"
+    ],
+    "short_description": "A cafe and bakery in Auckland CBD recommended for reading, coffee, studying / working.",
+    "best_for": [
+      "reading",
+      "coffee",
+      "studying_working",
+      "meeting_friends"
+    ],
+    "vibe": [
+      "quiet",
+      "relaxed"
+    ],
+    "best_time": [
+      "morning"
+    ],
+    "tips": [],
+    "recommendation_reasons": [
+      "Delicious coffee, and a great place to work (not too loud or cramped)"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/NkDRFq7GhzeP4AGSA",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "maeve-coffee",
+    "canonical_name": "Maeve Coffee",
+    "suburb_or_area": "Auckland CBD",
+    "primary_category": "cafe",
+    "categories": [
+      "cafe"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "C",
+    "curation_score": 2,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_zh"
+    ],
+    "source_languages": [
+      "zh"
+    ],
+    "short_description": "A comfortable CBD coffee spot recommended for pour-over coffee, quiet time and meeting friends.",
+    "best_for": [
+      "coffee",
+      "quiet_time",
+      "meeting_friends"
+    ],
+    "vibe": [
+      "quiet",
+      "relaxed"
+    ],
+    "best_time": [
+      "morning",
+      "midday"
+    ],
+    "tips": [],
+    "recommendation_reasons": [
+      "空间舒服 适合坐坐喝手冲"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/2otC9GNajZMLsMrm7?g_st=ic",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "origine-bistro",
+    "canonical_name": "Origine Bistro",
+    "suburb_or_area": "Auckland CBD",
+    "primary_category": "restaurant_bar",
+    "categories": [
+      "restaurant_bar"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "C",
+    "curation_score": 2,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_en"
+    ],
+    "source_languages": [
+      "en"
+    ],
+    "short_description": "A restaurant and bar in Auckland CBD recommended for brunch, meeting friends, date.",
+    "best_for": [
+      "brunch",
+      "meeting_friends",
+      "date"
+    ],
+    "vibe": [
+      "cozy"
+    ],
+    "best_time": [
+      "afternoon",
+      "evening"
+    ],
+    "tips": [
+      "Booking is necessary to secure a window side table."
+    ],
+    "recommendation_reasons": [
+      "Situated in Commercial Bay Mall, the restaurant has tasty cuisine and beautiful port sea view."
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/fA3xXjnDuxAkxKmv9?g_st=ac",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "mibo-coffee",
+    "canonical_name": "Mibo",
+    "suburb_or_area": "Auckland CBD",
+    "primary_category": "cafe",
+    "categories": [
+      "cafe"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": null,
+    "curation_score": null,
+    "source_count": null,
+    "source_forms": [],
+    "source_languages": [],
+    "short_description": null,
+    "best_for": [],
+    "vibe": [],
+    "best_time": [],
+    "tips": [],
+    "recommendation_reasons": [],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/aYtVoKtkZBDk6YMA6",
+    "metadata_status": "missing_from_source_workbook"
+  },
+  {
+    "place_id": "rumours-coffee",
+    "canonical_name": "Rumours Coffee",
+    "suburb_or_area": "Auckland CBD",
+    "primary_category": "cafe",
+    "categories": [
+      "cafe"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "C",
+    "curation_score": 2,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_zh"
+    ],
+    "source_languages": [
+      "zh"
+    ],
+    "short_description": "A cozy CBD coffee spot recommended for smooth flat whites, matcha drinks and casual catch-ups.",
+    "best_for": [
+      "reading",
+      "coffee",
+      "quiet_time",
+      "meeting_friends",
+      "date"
+    ],
+    "vibe": [
+      "relaxed",
+      "cozy"
+    ],
+    "best_time": [
+      "morning",
+      "midday",
+      "afternoon"
+    ],
+    "tips": [
+      "早上开得挺早！有时候有烘焙售卖或者咖啡活动！工作日三点关门，周六三点半，周日不开！"
+    ],
+    "recommendation_reasons": [
+      "韩国小哥哥开的店，white非常丝滑细腻，抹茶和姜黄奶茶也是！还有梨香奶盖的特调！店内装潢简洁美观，适合坐着聊天！"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/XPKcvwRfGGvFjMYb6",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "unity-books-auckland",
+    "canonical_name": "Unity Books Auckland",
+    "suburb_or_area": "Auckland CBD",
+    "primary_category": "shop",
+    "categories": [
+      "shop"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "C",
+    "curation_score": 2,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_en"
+    ],
+    "source_languages": [
+      "en"
+    ],
+    "short_description": "A CBD bookstore recommended for browsing, reading and pairing with nearby cafes.",
+    "best_for": [
+      "reading",
+      "window_shopping"
+    ],
+    "vibe": [
+      "relaxed",
+      "lively",
+      "local",
+      "cozy",
+      "artsy"
+    ],
+    "best_time": [
+      "any_sunny_day"
+    ],
+    "tips": [
+      "Theres lots of nice cafes near by too like Patch Cafe or Scarecrow Mediterranean Cafe. Its more of a walk from uni type of place cuz there no parking there, or if your in the cbd its a nice place too check out if you like books."
+    ],
+    "recommendation_reasons": [
+      "Just a good vibe, they have a good selection of books and the place is overall aesthetically pleasing imo"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/HXDiM6XkuSDrTvXg8",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "whisk-brew-nz",
+    "canonical_name": "Whisk & Brew NZ",
+    "suburb_or_area": "Ponsonby",
+    "primary_category": "cafe",
+    "categories": [
+      "cafe",
+      "library",
+      "hidden_gem"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "C",
+    "curation_score": 2,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_en"
+    ],
+    "source_languages": [
+      "en"
+    ],
+    "short_description": "A quiet Ponsonby cafe recommended for matcha, coffee, reading and walking around the neighbourhood.",
+    "best_for": [
+      "reading",
+      "coffee",
+      "meeting_friends",
+      "date"
+    ],
+    "vibe": [
+      "relaxed",
+      "local",
+      "artsy",
+      "hidden_gem"
+    ],
+    "best_time": [
+      "morning",
+      "midday",
+      "afternoon",
+      "weekdays",
+      "weekends"
+    ],
+    "tips": [
+      "You can in the carpark for free for 30mins behind the shop. Carpark entrance is on St Marys Road."
+    ],
+    "recommendation_reasons": [
+      "Its a very quiet hidden gem. Which makes excellent drinks. Especially if you like MATCHA! Sunny days, you can get a take out and walk about the green neighbourhood."
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/K2oHaJkCxoG31i6H8",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "seven-hills-cafe",
+    "canonical_name": "Seven Hills Cafe",
+    "suburb_or_area": "Takapuna",
+    "primary_category": "cafe",
+    "categories": [
+      "beach",
+      "cafe"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "review",
+    "curation_score": 4,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_zh"
+    ],
+    "source_languages": [
+      "zh"
+    ],
+    "short_description": "A cafe and bakery in Takapuna recommended for sea view, coffee, brunch.",
+    "best_for": [
+      "sea_view",
+      "coffee",
+      "brunch",
+      "quiet_time",
+      "meeting_friends",
+      "date"
+    ],
+    "vibe": [
+      "relaxed",
+      "scenic",
+      "lively",
+      "local",
+      "family_friendly"
+    ],
+    "best_time": [
+      "midday"
+    ],
+    "tips": [],
+    "recommendation_reasons": [
+      "风景，氛围以及食物都很好"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/aAJMWrTjwHvos4z39",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "wainoni-park-greenhithe-wainoni-pony-club",
+    "canonical_name": "Wainoni Park / Greenhithe Wainoni Pony Club",
+    "suburb_or_area": "Greenhithe",
+    "primary_category": "park",
+    "categories": [
+      "park",
+      "walk",
+      "hidden_gem"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "review",
+    "curation_score": 4,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_zh"
+    ],
+    "source_languages": [
+      "zh"
+    ],
+    "short_description": "A local Greenhithe park area recommended for quiet walks, open space, ponies, playground time and dog walks.",
+    "best_for": [
+      "getting_sun",
+      "walking",
+      "quiet_time",
+      "dog_walk"
+    ],
+    "vibe": [
+      "quiet",
+      "relaxed",
+      "scenic",
+      "nature_focused"
+    ],
+    "best_time": [
+      "any_sunny_day"
+    ],
+    "tips": [
+      "围绕整个公园都有免费停车点，不限停车时间。附近有一个Colins cafe，东西很好吃，环境舒适，适合家庭朋友聚会。"
+    ],
+    "recommendation_reasons": [
+      "这是一个几乎只有本地居民知道小众公园。这里面几乎每天都有漂亮的小马在里面晒太阳，有漂亮的步道，安全的街区，有一个非常大的足球场，和playground，非常适合遛娃遛狗。"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/wGyGJ1my7ZJQN98a7",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "show-wa-noodles",
+    "canonical_name": "Show Wa Noodles",
+    "suburb_or_area": "Flat Bush",
+    "primary_category": "restaurant_bar",
+    "categories": [
+      "restaurant_bar"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "review",
+    "curation_score": 2,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_en"
+    ],
+    "source_languages": [
+      "en"
+    ],
+    "short_description": "A restaurant and bar in Flat Bush recommended for meeting friends, date.",
+    "best_for": [
+      "meeting_friends",
+      "date"
+    ],
+    "vibe": [
+      "local",
+      "cozy",
+      "family_friendly",
+      "hidden_gem"
+    ],
+    "best_time": [
+      "sunset",
+      "evening"
+    ],
+    "tips": [
+      "Sunset and sit outside. Peak"
+    ],
+    "recommendation_reasons": [
+      "Banger Ramen. Banger, extremely good."
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/cBTc2sax783rP1sL8",
+    "metadata_status": "complete"
+  },
+  {
+    "place_id": "the-vic-devonport",
+    "canonical_name": "The Vic Devonport",
+    "suburb_or_area": "Devonport",
+    "primary_category": "cafe",
+    "categories": [
+      "cafe"
+    ],
+    "place_kind": "place",
+    "status": "approved_candidate",
+    "quality_tier": "review",
+    "curation_score": 2,
+    "source_count": 1,
+    "source_forms": [
+      "google_form_zh"
+    ],
+    "source_languages": [
+      "zh"
+    ],
+    "short_description": "A cafe and bakery in Devonport recommended for getting some sun, reading, coffee.",
+    "best_for": [
+      "getting_sun",
+      "reading",
+      "coffee",
+      "taking_photos",
+      "quiet_time",
+      "date"
+    ],
+    "vibe": [
+      "quiet",
+      "relaxed",
+      "cozy"
+    ],
+    "best_time": [
+      "afternoon"
+    ],
+    "tips": [],
+    "recommendation_reasons": [
+      "冰淇淋很好吃"
+    ],
+    "supplied_google_maps_url_or_address": "https://maps.app.goo.gl/sFNBz6cnCexsYLHY8?g_st=ic",
+    "metadata_status": "complete"
+  }
+]
